@@ -1,381 +1,252 @@
 <!DOCTYPE html>
-<html lang="zxx">
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <meta name="description" content="Orbitor,business,company,agency,modern,bootstrap4,tech,software">
-  <meta name="author" content="themefisher.com">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Doctor profile - Dr. Arjun Mehta, Senior Cardiologist.">
+  <title>Dr. Arjun Mehta | Novena Hospital</title>
 
-  <title>Novena- Health & Care Medical template</title>
-
-  <!-- Favicon -->
-  <link rel="shortcut icon" type="image/x-icon" href="/images/favicon.ico" />
-
-  <!-- bootstrap.min css -->
-  <link rel="stylesheet" href="plugins/bootstrap/css/bootstrap.min.css">
-  <!-- Icon Font Css -->
+  <link rel="shortcut icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="plugins/icofont/icofont.min.css">
-  <!-- Slick Slider  CSS -->
-  <link rel="stylesheet" href="plugins/slick-carousel/slick/slick.css">
-  <link rel="stylesheet" href="plugins/slick-carousel/slick/slick-theme.css">
-
-  <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="css/style.css">
-
+  <link rel="stylesheet" href="css/site.css">
 </head>
 
 <body id="top">
 
-<header>
-	<div class="header-top-bar">
-		<div class="container">
-			<div class="row align-items-center">
-				<div class="col-lg-6">
-					<ul class="top-bar-info list-inline-item pl-0 mb-0">
-						<li class="list-inline-item"><a href="mailto:support@gmail.com"><i class="icofont-support-faq mr-2"></i>support@novena.com</a></li>
-						<li class="list-inline-item"><i class="icofont-location-pin mr-2"></i>Address Ta-134/A, New York, USA </li>
-					</ul>
-				</div>
-				<div class="col-lg-6">
-					<div class="text-lg-right top-right-bar mt-2 mt-lg-0">
-						<a href="tel:+23-345-67890" >
-							<span>Call Now : </span>
-							<span class="h4">823-4565-13456</span>
-						</a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-	<nav class="navbar navbar-expand-lg navigation" id="navbar">
-		<div class="container">
-		 	 <a class="navbar-brand" href="index.html">
-			  	<img src="images/logo.png" alt="" class="img-fluid">
-			  </a>
+<!-- ================= TOP BAR ================= -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <ul class="topbar-info">
+      <li><i class="icofont-email"></i><a href="mailto:support@novena.com">support@novena.com</a></li>
+      <li class="hide-sm"><i class="icofont-location-pin"></i>Sector 18, New Delhi, India</li>
+      <li class="hide-sm"><i class="icofont-clock-time"></i>Emergency 24 x 7</li>
+    </ul>
+    <div class="topbar-social">
+      <a href="#" aria-label="Facebook"><i class="icofont-facebook"></i></a>
+      <a href="#" aria-label="Instagram"><i class="icofont-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="icofont-twitter"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="icofont-linkedin"></i></a>
+    </div>
+  </div>
+</div>
 
-		  	<button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarmain" aria-controls="navbarmain" aria-expanded="false" aria-label="Toggle navigation">
-			<span class="icofont-navigation-menu"></span>
-		  </button>
-	  
-		  <div class="collapse navbar-collapse" id="navbarmain">
-			<ul class="navbar-nav ml-auto">
-			  <li class="nav-item active">
-				<a class="nav-link" href="index.html">Home</a>
-			  </li>
-			   <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-			    <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand"><img src="images/logo.png" alt="Novena Hospital"></a>
 
-			    <li class="nav-item dropdown">
-					<a class="nav-link dropdown-toggle" href="department.html" id="dropdown02" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Department <i class="icofont-thin-down"></i></a>
-					<ul class="dropdown-menu" aria-labelledby="dropdown02">
-						<li><a class="dropdown-item" href="department.html">Departments</a></li>
-						<li><a class="dropdown-item" href="department-single.html">Department Single</a></li>
-					</ul>
-			  	</li>
+    <nav class="nav-desktop" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="service.html">Services</a>
+      <a href="department.html">Departments</a>
+      <a href="doctor.html" class="active">Doctors</a>
+      <a href="blog-sidebar.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
 
-			  	<li class="nav-item dropdown">
-					<a class="nav-link dropdown-toggle" href="doctor.html" id="dropdown03" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Doctors <i class="icofont-thin-down"></i></a>
-					<ul class="dropdown-menu" aria-labelledby="dropdown03">
-						<li><a class="dropdown-item" href="doctor.html">Doctors</a></li>
-						<li><a class="dropdown-item" href="doctor-single.html">Doctor Single</a></li>
-						<li><a class="dropdown-item" href="appoinment.html">Appoinment</a></li>
-					</ul>
-			  	</li>
-
-			   <li class="nav-item dropdown">
-					<a class="nav-link dropdown-toggle" href="blog-sidebar.html" id="dropdown05" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Blog <i class="icofont-thin-down"></i></a>
-					<ul class="dropdown-menu" aria-labelledby="dropdown05">
-						<li><a class="dropdown-item" href="blog-sidebar.html">Blog with Sidebar</a></li>
-
-						<li><a class="dropdown-item" href="blog-single.html">Blog Single</a></li>
-					</ul>
-			  	</li>
-			   <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-			</ul>
-		  </div>
-		</div>
-	</nav>
+    <div class="nav-actions">
+      <a href="tel:+919876543210" class="nav-phone"><i class="icofont-phone"></i><span><small>Emergency</small>+91 98765 43210</span></a>
+      <a href="appoinment.html" class="btn btn-primary btn-sm hide-xs">Appointment</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-controls="sideNav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
 </header>
-	
 
+<!-- ================= SIDE NAV (mobile) ================= -->
+<div class="side-overlay" id="sideOverlay"></div>
+<aside class="side-nav" id="sideNav" aria-hidden="true">
+  <div class="side-head">
+    <img src="images/logo.png" alt="Novena">
+    <button class="side-close" id="sideClose" aria-label="Close menu"><i class="icofont-close-line"></i></button>
+  </div>
+  <nav class="side-links">
+    <a href="index.html"><i class="icofont-home"></i>Home</a>
+    <a href="about.html"><i class="icofont-info-circle"></i>About</a>
+    <a href="service.html"><i class="icofont-stethoscope-alt"></i>Services</a>
+    <a href="department.html"><i class="icofont-building-alt"></i>Departments</a>
+    <a href="doctor.html" class="active"><i class="icofont-doctor-alt"></i>Doctors</a>
+    <a href="blog-sidebar.html"><i class="icofont-newspaper"></i>Blog</a>
+    <a href="contact.html"><i class="icofont-location-pin"></i>Contact</a>
+    <div class="side-drop">
+      <button class="side-drop-btn"><span><i class="icofont-listine-dots"></i>More Pages</span><i class="icofont-simple-down"></i></button>
+      <div class="side-drop-menu">
+        <a href="index.html#gallery">Gallery</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="department-single.html">Department Details</a>
+        <a href="doctor-single.html">Doctor Profile</a>
+        <a href="blog-single.html">Blog Details</a>
+        <a href="appoinment.html">Book Appointment</a>
+      </div>
+    </div>
+  </nav>
+  <div class="side-foot">
+    <a href="appoinment.html" class="btn btn-primary btn-block">Book Appointment</a>
+    <a href="tel:+919876543210" class="side-call"><i class="icofont-phone"></i>+91 98765 43210</a>
+    <div class="side-social">
+      <a href="#" aria-label="Facebook"><i class="icofont-facebook"></i></a>
+      <a href="#" aria-label="Instagram"><i class="icofont-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="icofont-twitter"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="icofont-linkedin"></i></a>
+    </div>
+  </div>
+</aside>
 
-<section class="page-title bg-1">
-  <div class="overlay"></div>
+<!-- ================= PAGE BANNER ================= -->
+<section class="page-banner" style="background-image:url('images/bg/22.jpg')">
   <div class="container">
-    <div class="row">
-      <div class="col-md-12">
-        <div class="block text-center">
-          <span class="text-white">Doctor Details</span>
-          <h1 class="text-capitalize mb-5 text-lg">Alexandar james</h1>
+    <span class="eyebrow">Doctor Details</span>
+    <h1>Dr. Arjun Mehta</h1>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html"><i class="icofont-home"></i> Home</a><i class="icofont-simple-right"></i><a href="doctor.html">Doctors</a><i class="icofont-simple-right"></i><span>Doctor Profile</span>
+    </nav>
+  </div>
+</section>
 
-          <!-- <ul class="list-inline breadcumb-nav">
-            <li class="list-inline-item"><a href="index.html" class="text-white">Home</a></li>
-            <li class="list-inline-item"><span class="text-white">/</span></li>
-            <li class="list-inline-item"><a href="#" class="text-white-50">Doctor Details</a></li>
-          </ul> -->
+<section class="section">
+  <div class="container profile-grid">
+    <div class="profile-card reveal">
+      <img src="images/team/1.jpg" alt="Dr. Arjun Mehta">
+      <div class="profile-body">
+        <h3>Dr. Arjun Mehta</h3>
+        <span class="role">Senior Cardiologist</span>
+        <ul class="info-list">
+          <li><i class="icofont-graduate-alt"></i>MBBS, MD, DM (Cardiology)</li>
+          <li><i class="icofont-badge"></i>18+ Years Experience</li>
+          <li><i class="icofont-ui-calendar"></i>Mon - Sat, 10 AM - 4 PM</li>
+          <li><i class="icofont-phone"></i><a href="tel:+919876543210">+91 98765 43210</a></li>
+        </ul>
+        <div class="f-social">
+          <a href="#" aria-label="Facebook"><i class="icofont-facebook"></i></a>
+          <a href="#" aria-label="Twitter"><i class="icofont-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="icofont-linkedin"></i></a>
+        </div>
+        <a href="appoinment.html" class="btn btn-primary btn-block">Book Appointment</a>
+      </div>
+    </div>
+    <div class="article reveal">
+      <span class="eyebrow">About Doctor</span>
+      <h2 class="section-h">Introducing <span>Myself</span></h2>
+      <p class="lead">I have been treating heart patients for more than 18 years, with a focus on preventive cardiology and minimally invasive procedures.</p>
+      <p>After completing my DM in Cardiology from AIIMS, New Delhi, I trained in interventional cardiology and have performed over 5,000 angiographies and angioplasties. I believe every patient deserves a clear explanation of their condition and options.</p>
+      <p>Outside the hospital, I run free heart check-up camps and awareness sessions on healthy living, diet and early warning signs of heart disease.</p>
+
+      <div class="two-col" style="margin-top:40px">
+        <div>
+          <h3>Education</h3>
+          <div class="timeline">
+            <div class="tl-item"><span class="tl-year">2001 - 2006</span><h4>MBBS</h4><p>Maulana Azad Medical College, New Delhi</p></div>
+            <div class="tl-item"><span class="tl-year">2006 - 2009</span><h4>MD - General Medicine</h4><p>PGIMER, Chandigarh</p></div>
+            <div class="tl-item"><span class="tl-year">2009 - 2012</span><h4>DM - Cardiology</h4><p>AIIMS, New Delhi</p></div>
+          </div>
+        </div>
+        <div>
+          <h3>Skills</h3>
+          <div class="skill"><div class="skill-top">Angioplasty <span>95%</span></div><div class="bar"><span class="bar-fill" data-width="95%"></span></div></div>
+          <div class="skill"><div class="skill-top">Echocardiography <span>90%</span></div><div class="bar"><span class="bar-fill" data-width="90%"></span></div></div>
+          <div class="skill"><div class="skill-top">Heart Failure Care <span>88%</span></div><div class="bar"><span class="bar-fill" data-width="88%"></span></div></div>
+          <div class="skill"><div class="skill-top">Preventive Cardiology <span>92%</span></div><div class="bar"><span class="bar-fill" data-width="92%"></span></div></div>
         </div>
       </div>
     </div>
   </div>
 </section>
-
-
-<section class="section doctor-single">
-	<div class="container">
-		<div class="row">
-			<div class="col-lg-4 col-md-6">
-				<div class="doctor-img-block">
-					<img src="images/team/1.jpg" alt="" class="img-fluid w-100">
-
-					<div class="info-block mt-4">
-						<h4 class="mb-0">Alexandar james</h4>
-						<p>Orthopedic Surgary</p>
-
-						<ul class="list-inline mt-4 doctor-social-links">
-							<li class="list-inline-item"><a href="#"><i class="icofont-facebook"></i></a></li>
-							<li class="list-inline-item"><a href="#"><i class="icofont-twitter"></i></a></li>
-							<li class="list-inline-item"><a href="#"><i class="icofont-skype"></i></a></li>
-							<li class="list-inline-item"><a href="#"><i class="icofont-linkedin"></i></a></li>
-							<li class="list-inline-item"><a href="#"><i class="icofont-pinterest"></i></a></li>
-						</ul>
-					</div>
-				</div>
-			</div>
-
-			<div class="col-lg-8 col-md-6">
-				<div class="doctor-details mt-4 mt-lg-0">
-					<h2 class="text-md">Introducing to myself</h2>
-					<div class="divider my-4"></div>
-					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam tempore cumque voluptate beatae quis inventore sapiente nemo, a eligendi nostrum expedita veritatis neque incidunt ipsa doloribus provident ex, at ullam. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam, perferendis officiis esse quae, nobis eius explicabo quidem? Officia accusamus repudiandae ea esse non reiciendis accusantium voluptates, facilis enim, corrupti eligendi?</p>
-					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nemo recusandae veritatis minus optio quod obcaecati laborum temporibus, deleniti vero perferendis molestias, ducimus facilis, sunt minima. Tempora, amet quasi asperiores voluptas?</p>
-
-					<a href="appoinment.html" class="btn btn-main-2 btn-round-full mt-3">Make an Appoinment<i class="icofont-simple-right ml-2  "></i></a>
-				</div>
-			</div>
-		</div>
-	</div>
+<section class="section testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Testimonials</span>
+      <h2 class="section-h">What Patients <span>Say About Us</span></h2>
+      <p>Real stories from people we have had the privilege to care for.</p>
+    </div>
+    <div class="t-slider" id="tSlider">
+      <div class="t-track" id="tTrack">
+        <div class="t-card"><i class="icofont-quote-left q"></i><div class="stars">★★★★★</div><p>Amazing service! The doctors were very caring and the staff explained everything clearly. Highly recommended.</p><div class="t-user"><img src="images/team/test-thumb1.jpg" alt=""><div><h5>Amit Singh</h5><span>Heart Patient</span></div></div></div>
+        <div class="t-card"><i class="icofont-quote-left q"></i><div class="stars">★★★★★</div><p>Expert doctors and very clean hospital. My mother&rsquo;s knee surgery went perfectly. Thank you Novena!</p><div class="t-user"><img src="images/team/test-thumb2.jpg" alt=""><div><h5>Sunita Rao</h5><span>Knee Replacement</span></div></div></div>
+        <div class="t-card"><i class="icofont-quote-left q"></i><div class="stars">★★★★★</div><p>Emergency team reached within minutes. Fast, professional and very supportive at a difficult time.</p><div class="t-user"><img src="images/team/test-thumb3.jpg" alt=""><div><h5>Rohit Gupta</h5><span>Emergency Care</span></div></div></div>
+        <div class="t-card"><i class="icofont-quote-left q"></i><div class="stars">★★★★☆</div><p>Nice environment and cashless insurance process was very smooth. Booking on WhatsApp was super easy.</p><div class="t-user"><img src="images/team/test-thumb4.jpg" alt=""><div><h5>Kavya Nair</h5><span>Maternity</span></div></div></div>
+      </div>
+    </div>
+    <div class="t-dots" id="tDots"></div>
+  </div>
 </section>
 
-<section class="section doctor-qualification gray-bg">
-	<div class="container">
-		<div class="row">
-			<div class="col-lg-6">
-				<div class="section-title">
-					<h3>My Educational Qualifications</h3>
-					<div class="divider my-4"></div>
-				</div>
-			</div>
-		</div>
-
-		<div class="row">
-			<div class="col-lg-6">
-				<div class="edu-block mb-5">
-					<span class="h6 text-muted">Year(2005-2007) </span>
-					<h4 class="mb-3 title-color">MBBS, M.D at University of Wyoming</h4>
-					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi doloremque harum, mollitia, soluta maxime porro veritatis fuga autem impedit corrupti aperiam sint, architecto, error nesciunt temporibus! Vel quod, dolor aliquam!</p>
-				</div>
-
-				<div class="edu-block">
-					<span class="h6 text-muted">Year(2007-2009) </span>
-					<h4 class="mb-3 title-color">M.D. of Netherland Medical College</h4>
-					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi doloremque harum, mollitia, soluta maxime porro veritatis fuga autem impedit corrupti aperiam sint, architecto, error nesciunt temporibus! Vel quod, dolor aliquam!</p>
-				</div>
-			</div>
-
-			<div class="col-lg-6">
-				<div class="edu-block mb-5">
-					<span class="h6 text-muted">Year(2009-2010) </span>
-					<h4 class="mb-3 title-color">MBBS, M.D at University of Japan</h4>
-					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi doloremque harum, mollitia, soluta maxime porro veritatis fuga autem impedit corrupti aperiam sint, architecto, error nesciunt temporibus! Vel quod, dolor aliquam!</p>
-				</div>
-
-				<div class="edu-block">
-					<span class="h6 text-muted">Year(2010-2011) </span>
-					<h4 class="mb-3 title-color">M.D. of Canada Medical College</h4>
-					<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi doloremque harum, mollitia, soluta maxime porro veritatis fuga autem impedit corrupti aperiam sint, architecto, error nesciunt temporibus! Vel quod, dolor aliquam!</p>
-				</div>
-			</div>
-		</div>
-	</div>
+<!-- ================= CTA ================= -->
+<section class="cta-band">
+  <div class="container cta-inner">
+    <div><h2>Need a doctor right now?</h2><p>Our team is available 24 x 7 for consultation and emergencies.</p></div>
+    <div class="cta-btns">
+      <a href="tel:+919876543210" class="btn btn-white"><i class="icofont-phone"></i> Call Now</a>
+      <a href="appoinment.html" class="btn btn-outline-light">Book Appointment</a>
+    </div>
+  </div>
 </section>
 
-
-<section class="section doctor-skills">
-	<div class="container">
-		<div class="row">
-			<div class="col-lg-4">
-				<h3>My skills</h3>
-				<div class="divider my-4"></div>
-				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. In architecto voluptatem alias, aspernatur voluptatibus corporis quisquam? Consequuntur, ad, doloribus, doloremque voluptatem at consectetur natus eum ipsam dolorum iste laudantium tenetur.</p>
-			</div>
-			<div class="col-lg-4">
-				<div class="skill-list">
-					<h5 class="mb-4">Expertise area</h5>
-					<ul class="list-unstyled department-service">
-						<li><i class="icofont-check mr-2"></i>International Drug Database</li>
-						<li><i class="icofont-check mr-2"></i>Stretchers and Stretcher Accessories</li>
-						<li><i class="icofont-check mr-2"></i>Cushions and Mattresses</li>
-						<li><i class="icofont-check mr-2"></i>Cholesterol and lipid tests</li>
-						<li><i class="icofont-check mr-2"></i>Critical Care Medicine Specialists</li>
-						<li><i class="icofont-check mr-2"></i>Emergency Assistance</li>
-					</ul>
-				</div>
-			</div>
-			<div class="col-lg-4">
-				<div class="sidebar-widget  gray-bg p-4">
-					<h5 class="mb-4">Make Appoinment</h5>
-
-					<ul class="list-unstyled lh-35">
-					  <li class="d-flex justify-content-between align-items-center">
-					    <a href="#">Monday - Friday</a>
-					    <span>9:00 - 17:00</span>
-					  </li>
-					  <li class="d-flex justify-content-between align-items-center">
-					    <a href="#">Saturday</a>
-					    <span>9:00 - 16:00</span>
-					  </li>
-					  <li class="d-flex justify-content-between align-items-center">
-					    <a href="#">Sunday</a>
-					    <span>Closed</span>
-					  </li>
-					</ul>
-
-					<div class="sidebar-contatct-info mt-4">
-						<p class="mb-0">Need Urgent Help?</p>
-						<h3 class="text-color-2">+23-4565-65768</h3>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-</section>
-
-
-<!-- footer Start -->
-<footer class="footer section gray-bg">
-	<div class="container">
-		<div class="row">
-			<div class="col-lg-4 mr-auto col-sm-6">
-				<div class="widget mb-5 mb-lg-0">
-					<div class="logo mb-4">
-						<img src="images/logo.png" alt="" class="img-fluid">
-					</div>
-					<p>Tempora dolorem voluptatum nam vero assumenda voluptate, facilis ad eos obcaecati tenetur veritatis eveniet distinctio possimus.</p>
-
-					<ul class="list-inline footer-socials mt-4">
-						<li class="list-inline-item"><a href="https://www.facebook.com/themefisher"><i class="icofont-facebook"></i></a></li>
-						<li class="list-inline-item"><a href="https://twitter.com/themefisher"><i class="icofont-twitter"></i></a></li>
-						<li class="list-inline-item"><a href="https://www.pinterest.com/themefisher/"><i class="icofont-linkedin"></i></a></li>
-					</ul>
-				</div>
-			</div>
-
-			<div class="col-lg-2 col-md-6 col-sm-6">
-				<div class="widget mb-5 mb-lg-0">
-					<h4 class="text-capitalize mb-3">Department</h4>
-					<div class="divider mb-4"></div>
-
-					<ul class="list-unstyled footer-menu lh-35">
-						<li><a href="#">Surgery </a></li>
-						<li><a href="#">Wome's Health</a></li>
-						<li><a href="#">Radiology</a></li>
-						<li><a href="#">Cardioc</a></li>
-						<li><a href="#">Medicine</a></li>
-					</ul>
-				</div>
-			</div>
-
-			<div class="col-lg-2 col-md-6 col-sm-6">
-				<div class="widget mb-5 mb-lg-0">
-					<h4 class="text-capitalize mb-3">Support</h4>
-					<div class="divider mb-4"></div>
-
-					<ul class="list-unstyled footer-menu lh-35">
-						<li><a href="#">Terms & Conditions</a></li>
-						<li><a href="#">Privacy Policy</a></li>
-						<li><a href="#">Company Support </a></li>
-						<li><a href="#">FAQuestions</a></li>
-						<li><a href="#">Company Licence</a></li>
-					</ul>
-				</div>
-			</div>
-
-			<div class="col-lg-3 col-md-6 col-sm-6">
-				<div class="widget widget-contact mb-5 mb-lg-0">
-					<h4 class="text-capitalize mb-3">Get in Touch</h4>
-					<div class="divider mb-4"></div>
-
-					<div class="footer-contact-block mb-4">
-						<div class="icon d-flex align-items-center">
-							<i class="icofont-email mr-3"></i>
-							<span class="h6 mb-0">Support Available for 24/7</span>
-						</div>
-						<h4 class="mt-2"><a href="tel:+23-345-67890">Support@email.com</a></h4>
-					</div>
-
-					<div class="footer-contact-block">
-						<div class="icon d-flex align-items-center">
-							<i class="icofont-support mr-3"></i>
-							<span class="h6 mb-0">Mon to Fri : 08:30 - 18:00</span>
-						</div>
-						<h4 class="mt-2"><a href="tel:+23-345-67890">+23-456-6588</a></h4>
-					</div>
-				</div>
-			</div>
-		</div>
-		
-		<div class="footer-btm py-4 mt-5">
-			<div class="row align-items-center justify-content-between">
-				<div class="col-lg-6">
-					<div class="copyright">
-						&copy; Copyright Reserved to <span class="text-color">Novena</span> by <a href="https://themefisher.com/" target="_blank">Themefisher</a>
-					</div>
-				</div>
-				<div class="col-lg-6">
-					<div class="subscribe-form text-lg-right mt-5 mt-lg-0">
-						<form action="#" class="subscribe">
-							<input type="text" class="form-control" placeholder="Your Email address">
-							<a href="#" class="btn btn-main-2 btn-round-full">Subscribe</a>
-						</form>
-					</div>
-				</div>
-			</div>
-
-			<div class="row">
-				<div class="col-lg-4">
-					<a class="backtop js-scroll-trigger" href="#top">
-						<i class="icofont-long-arrow-up"></i>
-					</a>
-				</div>
-			</div>
-		</div>
-	</div>
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="f-col">
+      <img src="images/logo.png" alt="Novena" class="f-logo">
+      <p>Delivering compassionate, affordable and advanced health care to every family for more than 25 years.</p>
+      <div class="f-social">
+        <a href="#" aria-label="Facebook"><i class="icofont-facebook"></i></a>
+        <a href="#" aria-label="Instagram"><i class="icofont-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="icofont-twitter"></i></a>
+        <a href="#" aria-label="YouTube"><i class="icofont-youtube-play"></i></a>
+      </div>
+    </div>
+    <div class="f-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="doctor.html">Doctors</a></li>
+        <li><a href="blog-sidebar.html">Blog</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Departments</h4>
+      <ul>
+        <li><a href="department-single.html">Cardiology</a></li>
+        <li><a href="department-single.html">Neurology</a></li>
+        <li><a href="department-single.html">Orthopaedics</a></li>
+        <li><a href="department-single.html">Gynaecology</a></li>
+        <li><a href="department-single.html">Dental Care</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Newsletter</h4>
+      <p>Get health tips and hospital updates in your inbox.</p>
+      <form class="newsletter" data-local-form="Thanks for subscribing!" novalidate>
+        <input type="email" name="email" placeholder="Your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container fb-inner">
+      <p>&copy; <span id="year"></span> Novena Hospital. All rights reserved.</p>
+      <p><a href="#">Privacy Policy</a> &middot; <a href="#">Terms</a></p>
+    </div>
+  </div>
 </footer>
-   
 
-    <!-- 
-    Essential Scripts
-    =====================================-->
+<!-- ================= FLOATING BUTTONS ================= -->
+<div class="float-btns">
+  <a href="https://wa.me/919876543210?text=Hello%2C%20I%20want%20to%20book%20an%20appointment" target="_blank" rel="noopener" class="fab fab-wa" aria-label="Chat on WhatsApp">
+    <i class="icofont-brand-whatsapp"></i><span class="fab-label">Chat with us</span>
+  </a>
+  <a href="tel:+919876543210" class="fab fab-call" aria-label="Call now">
+    <i class="icofont-phone"></i><span class="fab-label">Call now</span>
+  </a>
+</div>
+<button class="back-top" id="backTop" aria-label="Back to top"><i class="icofont-long-arrow-up"></i></button>
 
-    
-    <!-- Main jQuery -->
-    <script src="plugins/jquery/jquery.js"></script>
-    <!-- Bootstrap 4.3.2 -->
-    <script src="plugins/bootstrap/js/popper.js"></script>
-    <script src="plugins/bootstrap/js/bootstrap.min.js"></script>
-    <script src="plugins/counterup/jquery.easing.js"></script>
-    <!-- Slick Slider -->
-    <script src="plugins/slick-carousel/slick/slick.min.js"></script>
-    <!-- Counterup -->
-    <script src="plugins/counterup/jquery.waypoints.min.js"></script>
-    
-    <script src="plugins/shuffle/shuffle.min.js"></script>
-    <script src="plugins/counterup/jquery.counterup.min.js"></script>
-    <!-- Google Map -->
-    <script src="plugins/google-map/map.js"></script>
-    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAkeLMlsiwzp6b3Gnaxd86lvakimwGA6UA&callback=initMap"></script>    
-    
-    <script src="js/script.js"></script>
-    <script src="js/contact.js"></script>
-
-  </body>
-  </html>
+<script src="js/site.js"></script>
+</body>
+</html>
